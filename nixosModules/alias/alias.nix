@@ -20,6 +20,9 @@
       (writeShellScriptBin "nix-install" (builtins.readFile ./nix-install.sh))
       (writeShellScriptBin "nix-iso" (builtins.readFile ./nix-iso.sh))
       (writeShellScriptBin "nix-clean" (builtins.readFile ./nix-clean.sh))
+      (writeShellScriptBin "microsocks_create" (builtins.readFile ./microsocks_create.sh))
+      (writeShellScriptBin "inc_mac" (builtins.readFile ./inc_mac.sh))
+      (writeShellScriptBin "microsocks_down" (builtins.readFile ./microsocks_down.sh))
     ];
   };
 }
