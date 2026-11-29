@@ -140,6 +140,25 @@ function nmap-parse-protocols(){
 	done
 }
 
+function microsocks_enable() {
+    echo "[*] Enabling microsocks..."
+
+    for i in $(seq 1 5)
+    do
+        local mac_ip=$(ip -j addr show dev "mac${i}" | jq -r '.[].addr_info[] | select(.family=="inet") | .local')
+        microsocks -i 127.0.0.1 -p "108$i" -b "${mac_ip}" &> /tmp/microsocks.log & 
+    done
+    mv /etc/proxychains.conf /etc/proxychains.conf.bak
+    cp /etc/proxychains_microsocks.conf /etc/proxychains.conf
+}
+
+function microsocks_disable() {
+    echo "[*] Disabling microsocks..."
+
+    pkill microsocks
+    mv /etc/proxychains.conf.bak /etc/proxychains.conf
+}
+
 # GUI
 alias thunar='GTK_THEME=Adwaita:dark thunar &> /dev/null &'
 alias firefox='firefox &> /dev/null &'
