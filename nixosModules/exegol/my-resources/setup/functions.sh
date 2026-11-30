@@ -560,3 +560,9 @@ function install_yazi {
 
   cp "$MY_ROOT_PATH/setup/yazi/yazi.toml" ~/.config/yazi/
 }
+
+function install_nxc-shares() {
+  echo "[*] Installing nxc-shares"
+
+  uv tool install git+https://github.com/lap1nou/nxc-shares@master --force
+}
