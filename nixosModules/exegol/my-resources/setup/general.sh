@@ -35,6 +35,7 @@ INSTALLS=(
   install_exegol-history
   install_web-server
   install_revshell-gen
+  install_nxc-shares
   install_vscode
   install_syphoon
   install_gum
