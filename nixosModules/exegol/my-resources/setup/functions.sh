@@ -564,5 +564,5 @@ function install_yazi {
 function install_nxc-shares() {
   echo "[*] Installing nxc-shares"
 
-  uv tool install git+https://github.com/lap1nou/nxc-shares@main --force
+  uv tool install git+https://github.com/lap1nou/nxc-shares@33f4da647a949d23c41b3252c5f0e6e8560e5b9d --force
 }
