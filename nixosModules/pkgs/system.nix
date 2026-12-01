@@ -20,6 +20,7 @@
       pavucontrol
       networkmanagerapplet
       sbctl
+      dhcpcd
       efitools
     ];
 
