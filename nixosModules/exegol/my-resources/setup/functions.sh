@@ -259,8 +259,8 @@ function install_syphoon() {
 
 function install_dbeaver() {
     echo "[*] Installing DBeaver"
-    local VERSION="26.1.5"
-    local HASH="f6ea1137724fe80d5b27f4b4900df055c6cac4274a9f41e4e4005bd7ddd1dd4c"
+    local VERSION="26.3.0"
+    local HASH="cfc1a3b7d62ecf98c1d5e270c7d0d7c68bded7576eeb3ad11a8aad23bf242189"
     local ARTIFACT_PATH="/tmp/dbeaver.deb"
 
     wget -q "https://github.com/dbeaver/dbeaver/releases/download/$VERSION/dbeaver-ce-$VERSION-linux-x86_64.deb" -O "$ARTIFACT_PATH"
