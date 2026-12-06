@@ -570,5 +570,8 @@ function install_nxc-shares() {
 function install_wtftp() {
   echo "[*] Installing wtftp"
 
-  uv tool install git+https://github.com/garrettfoster13/wtftp@30111209681e2735bc8fea8e5218fde09ff53c8a --force
+  git -C /opt/tools clone --depth 1 https://github.com/garrettfoster13/wtftp.git
+  cd /opt/tools/wtftp || exit
+  git checkout 30111209681e2735bc8fea8e5218fde09ff53c8a
+  uv sync
 }
