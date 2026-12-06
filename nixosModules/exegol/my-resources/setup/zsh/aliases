@@ -158,6 +158,7 @@ function microsocks_disable() {
     pkill microsocks
     mv /etc/proxychains.conf.bak /etc/proxychains.conf
 }
+alias wtftp='uv run /opt/tools/wtftp/wtftp.py'
 
 # GUI
 alias thunar='GTK_THEME=Adwaita:dark thunar &> /dev/null &'
