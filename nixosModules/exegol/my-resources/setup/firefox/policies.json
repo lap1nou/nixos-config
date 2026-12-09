@@ -70,6 +70,10 @@
             {
               "url": "https://www.revshells.com/",
               "name": "Reverse Shell Generator"
+            },
+            {
+              "url": "https://csp-evaluator.withgoogle.com/",
+              "name": "CSP Evaluator"
             }
           ]
         },
