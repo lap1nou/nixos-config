@@ -19,6 +19,8 @@
         tab_bar_edge = "top";
         enable_audio_bell = false;
         scrollbar_interactive = "yes";
+        allow_hyperlinks = "no";
+        detect_urls = "no";
       };
       keybindings = {
         "ctrl+c" = "copy_or_interrupt";
