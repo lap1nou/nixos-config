@@ -575,3 +575,10 @@ function install_wtftp() {
   git checkout 30111209681e2735bc8fea8e5218fde09ff53c8a
   uv sync
 }
+
+function install_trickest_resolvers() {
+  echo "[*] Installing Trickest DNS resolvers"
+
+  wget -q "https://raw.githubusercontent.com/trickest/resolvers/refs/heads/main/resolvers.txt" -O "/opt/list/resolvers.txt"
+}
+
